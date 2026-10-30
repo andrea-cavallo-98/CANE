@@ -1,0 +1,2284 @@
+[
+ {
+  "experiment": "main",
+  "model": "cane",
+  "group": "both",
+  "view": "both",
+  "dset": "abide",
+  "name": "cane_abide_F4_Lv2_Lc2_K1_cat_do0.3_wd1e-05_ln0",
+  "config": {
+   "model": "cane",
+   "dset": "abide",
+   "view": "both",
+   "F": 4,
+   "Lv": 2,
+   "Lc": 2,
+   "K": 1,
+   "dropout": 0.3,
+   "wd": 1e-05,
+   "ln": false
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 4,4 --hidden_sizes 4,4,4 --hidden_mlp_sizes 4,128 --K 1 --dropout 0.3 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/cane_abide_F4_Lv2_Lc2_K1_cat_do0.3_wd1e-05_ln0"
+ },
+ {
+  "experiment": "main",
+  "model": "cane",
+  "group": "both",
+  "view": "both",
+  "dset": "adni1",
+  "name": "cane_adni1_F64_Lv1_Lc1_K1_cat_do0.3_wd1e-05_ln0",
+  "config": {
+   "model": "cane",
+   "dset": "adni1",
+   "view": "both",
+   "F": 64,
+   "Lv": 1,
+   "Lc": 1,
+   "K": 1,
+   "dropout": 0.3,
+   "wd": 1e-05,
+   "ln": false
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 64 --hidden_sizes 64,64 --hidden_mlp_sizes 64,128 --K 1 --dropout 0.3 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/cane_adni1_F64_Lv1_Lc1_K1_cat_do0.3_wd1e-05_ln0"
+ },
+ {
+  "experiment": "main",
+  "model": "cane",
+  "group": "both",
+  "view": "both",
+  "dset": "adni2",
+  "name": "cane_adni2_F64_Lv1_Lc1_K2_cat_do0.5_wd1e-05_ln1",
+  "config": {
+   "model": "cane",
+   "dset": "adni2",
+   "view": "both",
+   "F": 64,
+   "Lv": 1,
+   "Lc": 1,
+   "K": 2,
+   "dropout": 0.5,
+   "wd": 1e-05,
+   "ln": true
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 64 --hidden_sizes 64,64 --hidden_mlp_sizes 64,128 --K 2 --dropout 0.5 --weight_decay 1e-05 --use_layer_norm True --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/cane_adni2_F64_Lv1_Lc1_K2_cat_do0.5_wd1e-05_ln1"
+ },
+ {
+  "experiment": "main",
+  "model": "cane",
+  "group": "both",
+  "view": "both",
+  "dset": "adni3",
+  "name": "cane_adni3_F16_Lv1_Lc1_K2_cat_do0.5_wd1e-05_ln0",
+  "config": {
+   "model": "cane",
+   "dset": "adni3",
+   "view": "both",
+   "F": 16,
+   "Lv": 1,
+   "Lc": 1,
+   "K": 2,
+   "dropout": 0.5,
+   "wd": 1e-05,
+   "ln": false
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 16 --hidden_sizes 16,16 --hidden_mlp_sizes 16,128 --K 2 --dropout 0.5 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/cane_adni3_F16_Lv1_Lc1_K2_cat_do0.5_wd1e-05_ln0"
+ },
+ {
+  "experiment": "main",
+  "model": "cane",
+  "group": "both",
+  "view": "both",
+  "dset": "dsads_loc_stats",
+  "name": "cane_dsads_loc_stats_F64_Lv2_Lc2_K3_cat_do0.5_wd0.0001_ln1",
+  "config": {
+   "model": "cane",
+   "dset": "dsads_loc_stats",
+   "view": "both",
+   "F": 64,
+   "Lv": 2,
+   "Lc": 2,
+   "K": 3,
+   "dropout": 0.5,
+   "wd": 0.0001,
+   "ln": true
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 64,64 --hidden_sizes 64,64,64 --hidden_mlp_sizes 64,128 --K 3 --dropout 0.5 --weight_decay 0.0001 --use_layer_norm True --ln_type graph --node_readout cat --cov_norm trace --batchSize 1000 --lr 0.01 --nEpochs 1000 --patience 100 --cov_source raw --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/cane_dsads_loc_stats_F64_Lv2_Lc2_K3_cat_do0.5_wd0.0001_ln1"
+ },
+ {
+  "experiment": "main",
+  "model": "cane",
+  "group": "both",
+  "view": "both",
+  "dset": "mhealth_loc_stats",
+  "name": "cane_mhealth_loc_stats_F32_Lv1_Lc1_K1_cat_do0.5_wd0.001_ln0",
+  "config": {
+   "model": "cane",
+   "dset": "mhealth_loc_stats",
+   "view": "both",
+   "F": 32,
+   "Lv": 1,
+   "Lc": 1,
+   "K": 1,
+   "dropout": 0.5,
+   "wd": 0.001,
+   "ln": false
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 32 --hidden_sizes 32,32 --hidden_mlp_sizes 32,128 --K 1 --dropout 0.5 --weight_decay 0.001 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 1000 --lr 0.01 --nEpochs 1000 --patience 100 --cov_source raw --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/cane_mhealth_loc_stats_F32_Lv1_Lc1_K1_cat_do0.5_wd0.001_ln0"
+ },
+ {
+  "experiment": "main",
+  "model": "cane",
+  "group": "both",
+  "view": "both",
+  "dset": "realdisp_loc_stats",
+  "name": "cane_realdisp_loc_stats_F32_Lv1_Lc1_K2_cat_do0.5_wd0.001_ln1",
+  "config": {
+   "model": "cane",
+   "dset": "realdisp_loc_stats",
+   "view": "both",
+   "F": 32,
+   "Lv": 1,
+   "Lc": 1,
+   "K": 2,
+   "dropout": 0.5,
+   "wd": 0.001,
+   "ln": true
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 32 --hidden_sizes 32,32 --hidden_mlp_sizes 32,128 --K 2 --dropout 0.5 --weight_decay 0.001 --use_layer_norm True --ln_type graph --node_readout cat --cov_norm trace --batchSize 1000 --lr 0.01 --nEpochs 1000 --patience 100 --cov_source raw --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/cane_realdisp_loc_stats_F32_Lv1_Lc1_K2_cat_do0.5_wd0.001_ln1"
+ },
+ {
+  "experiment": "main",
+  "model": "cca",
+  "group": "both",
+  "view": "both",
+  "dset": "abide",
+  "name": "cca_abide_both_k5_h128",
+  "config": {
+   "model": "cca",
+   "dset": "abide",
+   "view": "both",
+   "K": 5,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method cca --view both --n_components 5 --hidden_mlp_sizes 128 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/cca_abide_both_k5_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "cca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni1",
+  "name": "cca_adni1_both_k5_h128-128",
+  "config": {
+   "model": "cca",
+   "dset": "adni1",
+   "view": "both",
+   "K": 5,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method cca --view both --n_components 5 --hidden_mlp_sizes 128,128 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/cca_adni1_both_k5_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "cca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni2",
+  "name": "cca_adni2_both_k5_h32-32",
+  "config": {
+   "model": "cca",
+   "dset": "adni2",
+   "view": "both",
+   "K": 5,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method cca --view both --n_components 5 --hidden_mlp_sizes 32,32 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/cca_adni2_both_k5_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "cca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni3",
+  "name": "cca_adni3_both_k5_h32-32",
+  "config": {
+   "model": "cca",
+   "dset": "adni3",
+   "view": "both",
+   "K": 5,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method cca --view both --n_components 5 --hidden_mlp_sizes 32,32 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/cca_adni3_both_k5_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "cca",
+  "group": "both",
+  "view": "both",
+  "dset": "dsads_loc_stats",
+  "name": "cca_dsads_loc_stats_both_k20_h128-128",
+  "config": {
+   "model": "cca",
+   "dset": "dsads_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method cca --view both --n_components 20 --hidden_mlp_sizes 128,128 --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/cca_dsads_loc_stats_both_k20_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "cca",
+  "group": "both",
+  "view": "both",
+  "dset": "mhealth_loc_stats",
+  "name": "cca_mhealth_loc_stats_both_k20_h32",
+  "config": {
+   "model": "cca",
+   "dset": "mhealth_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "32"
+  },
+  "command": "python training/train_baselines.py --method cca --view both --n_components 20 --hidden_mlp_sizes 32 --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/cca_mhealth_loc_stats_both_k20_h32"
+ },
+ {
+  "experiment": "main",
+  "model": "cca",
+  "group": "both",
+  "view": "both",
+  "dset": "realdisp_loc_stats",
+  "name": "cca_realdisp_loc_stats_both_k20_h128-128-128",
+  "config": {
+   "model": "cca",
+   "dset": "realdisp_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "128,128,128"
+  },
+  "command": "python training/train_baselines.py --method cca --view both --n_components 20 --hidden_mlp_sizes 128,128,128 --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/cca_realdisp_loc_stats_both_k20_h128-128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "dcca",
+  "group": "both",
+  "view": "both",
+  "dset": "abide",
+  "name": "dcca_abide_both_k5_h128",
+  "config": {
+   "model": "dcca",
+   "dset": "abide",
+   "view": "both",
+   "K": 5,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method dcca --view both --n_components 5 --hidden_mlp_sizes 128 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/dcca_abide_both_k5_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "dcca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni1",
+  "name": "dcca_adni1_both_k5_h32-32-32",
+  "config": {
+   "model": "dcca",
+   "dset": "adni1",
+   "view": "both",
+   "K": 5,
+   "hidden": "32,32,32"
+  },
+  "command": "python training/train_baselines.py --method dcca --view both --n_components 5 --hidden_mlp_sizes 32,32,32 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/dcca_adni1_both_k5_h32-32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "dcca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni2",
+  "name": "dcca_adni2_both_k5_h32-32",
+  "config": {
+   "model": "dcca",
+   "dset": "adni2",
+   "view": "both",
+   "K": 5,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method dcca --view both --n_components 5 --hidden_mlp_sizes 32,32 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/dcca_adni2_both_k5_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "dcca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni3",
+  "name": "dcca_adni3_both_k5_h32-32",
+  "config": {
+   "model": "dcca",
+   "dset": "adni3",
+   "view": "both",
+   "K": 5,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method dcca --view both --n_components 5 --hidden_mlp_sizes 32,32 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/dcca_adni3_both_k5_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "dcca",
+  "group": "both",
+  "view": "both",
+  "dset": "dsads_loc_stats",
+  "name": "dcca_dsads_loc_stats_both_k10_h128-128-128",
+  "config": {
+   "model": "dcca",
+   "dset": "dsads_loc_stats",
+   "view": "both",
+   "K": 10,
+   "hidden": "128,128,128"
+  },
+  "command": "python training/train_baselines.py --method dcca --view both --n_components 10 --hidden_mlp_sizes 128,128,128 --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/dcca_dsads_loc_stats_both_k10_h128-128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "dcca",
+  "group": "both",
+  "view": "both",
+  "dset": "mhealth_loc_stats",
+  "name": "dcca_mhealth_loc_stats_both_k10_h128",
+  "config": {
+   "model": "dcca",
+   "dset": "mhealth_loc_stats",
+   "view": "both",
+   "K": 10,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method dcca --view both --n_components 10 --hidden_mlp_sizes 128 --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/dcca_mhealth_loc_stats_both_k10_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "dcca",
+  "group": "both",
+  "view": "both",
+  "dset": "realdisp_loc_stats",
+  "name": "dcca_realdisp_loc_stats_both_k20_h128",
+  "config": {
+   "model": "dcca",
+   "dset": "realdisp_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method dcca --view both --n_components 20 --hidden_mlp_sizes 128 --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/dcca_realdisp_loc_stats_both_k20_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "kcca",
+  "group": "both",
+  "view": "both",
+  "dset": "abide",
+  "name": "kcca_abide_both_k20_h32-32-32",
+  "config": {
+   "model": "kcca",
+   "dset": "abide",
+   "view": "both",
+   "K": 20,
+   "hidden": "32,32,32"
+  },
+  "command": "python training/train_baselines.py --method kcca --view both --n_components 20 --hidden_mlp_sizes 32,32,32 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/kcca_abide_both_k20_h32-32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "kcca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni1",
+  "name": "kcca_adni1_both_k20_h128",
+  "config": {
+   "model": "kcca",
+   "dset": "adni1",
+   "view": "both",
+   "K": 20,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method kcca --view both --n_components 20 --hidden_mlp_sizes 128 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/kcca_adni1_both_k20_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "kcca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni2",
+  "name": "kcca_adni2_both_k20_h128",
+  "config": {
+   "model": "kcca",
+   "dset": "adni2",
+   "view": "both",
+   "K": 20,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method kcca --view both --n_components 20 --hidden_mlp_sizes 128 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/kcca_adni2_both_k20_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "kcca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni3",
+  "name": "kcca_adni3_both_k20_h32-32",
+  "config": {
+   "model": "kcca",
+   "dset": "adni3",
+   "view": "both",
+   "K": 20,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method kcca --view both --n_components 20 --hidden_mlp_sizes 32,32 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/kcca_adni3_both_k20_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "kcca",
+  "group": "both",
+  "view": "both",
+  "dset": "dsads_loc_stats",
+  "name": "kcca_dsads_loc_stats_both_k20_h32",
+  "config": {
+   "model": "kcca",
+   "dset": "dsads_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "32"
+  },
+  "command": "python training/train_baselines.py --method kcca --view both --n_components 20 --hidden_mlp_sizes 32 --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/kcca_dsads_loc_stats_both_k20_h32"
+ },
+ {
+  "experiment": "main",
+  "model": "kcca",
+  "group": "both",
+  "view": "both",
+  "dset": "mhealth_loc_stats",
+  "name": "kcca_mhealth_loc_stats_both_k20_h128",
+  "config": {
+   "model": "kcca",
+   "dset": "mhealth_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method kcca --view both --n_components 20 --hidden_mlp_sizes 128 --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/kcca_mhealth_loc_stats_both_k20_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "kcca",
+  "group": "both",
+  "view": "both",
+  "dset": "realdisp_loc_stats",
+  "name": "kcca_realdisp_loc_stats_both_k20_h32-32",
+  "config": {
+   "model": "kcca",
+   "dset": "realdisp_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method kcca --view both --n_components 20 --hidden_mlp_sizes 32,32 --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/kcca_realdisp_loc_stats_both_k20_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "mlp",
+  "group": "both",
+  "view": "both",
+  "dset": "abide",
+  "name": "mlp_abide_both_k0_h128-128-128",
+  "config": {
+   "model": "mlp",
+   "dset": "abide",
+   "view": "both",
+   "K": 0,
+   "hidden": "128,128,128"
+  },
+  "command": "python training/train_baselines.py --method mlp --view both --n_components 0 --hidden_mlp_sizes 128,128,128 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/mlp_abide_both_k0_h128-128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "mlp",
+  "group": "both",
+  "view": "both",
+  "dset": "adni1",
+  "name": "mlp_adni1_both_k0_h128-128-128",
+  "config": {
+   "model": "mlp",
+   "dset": "adni1",
+   "view": "both",
+   "K": 0,
+   "hidden": "128,128,128"
+  },
+  "command": "python training/train_baselines.py --method mlp --view both --n_components 0 --hidden_mlp_sizes 128,128,128 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/mlp_adni1_both_k0_h128-128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "mlp",
+  "group": "both",
+  "view": "both",
+  "dset": "adni2",
+  "name": "mlp_adni2_both_k0_h128-128-128",
+  "config": {
+   "model": "mlp",
+   "dset": "adni2",
+   "view": "both",
+   "K": 0,
+   "hidden": "128,128,128"
+  },
+  "command": "python training/train_baselines.py --method mlp --view both --n_components 0 --hidden_mlp_sizes 128,128,128 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/mlp_adni2_both_k0_h128-128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "mlp",
+  "group": "both",
+  "view": "both",
+  "dset": "adni3",
+  "name": "mlp_adni3_both_k0_h128-128-128",
+  "config": {
+   "model": "mlp",
+   "dset": "adni3",
+   "view": "both",
+   "K": 0,
+   "hidden": "128,128,128"
+  },
+  "command": "python training/train_baselines.py --method mlp --view both --n_components 0 --hidden_mlp_sizes 128,128,128 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/mlp_adni3_both_k0_h128-128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "mlp",
+  "group": "both",
+  "view": "both",
+  "dset": "dsads_loc_stats",
+  "name": "mlp_dsads_loc_stats_both_k0_h32-32",
+  "config": {
+   "model": "mlp",
+   "dset": "dsads_loc_stats",
+   "view": "both",
+   "K": 0,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method mlp --view both --n_components 0 --hidden_mlp_sizes 32,32 --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/mlp_dsads_loc_stats_both_k0_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "mlp",
+  "group": "both",
+  "view": "both",
+  "dset": "mhealth_loc_stats",
+  "name": "mlp_mhealth_loc_stats_both_k0_h128-128",
+  "config": {
+   "model": "mlp",
+   "dset": "mhealth_loc_stats",
+   "view": "both",
+   "K": 0,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method mlp --view both --n_components 0 --hidden_mlp_sizes 128,128 --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/mlp_mhealth_loc_stats_both_k0_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "mlp",
+  "group": "both",
+  "view": "both",
+  "dset": "realdisp_loc_stats",
+  "name": "mlp_realdisp_loc_stats_both_k0_h128",
+  "config": {
+   "model": "mlp",
+   "dset": "realdisp_loc_stats",
+   "view": "both",
+   "K": 0,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method mlp --view both --n_components 0 --hidden_mlp_sizes 128 --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/mlp_realdisp_loc_stats_both_k0_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "mlp",
+  "group": "one",
+  "view": "first",
+  "dset": "abide",
+  "name": "mlp_abide_first_k0_h128",
+  "config": {
+   "model": "mlp",
+   "dset": "abide",
+   "view": "first",
+   "K": 0,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method mlp --view first --n_components 0 --hidden_mlp_sizes 128 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/mlp_abide_first_k0_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "mlp",
+  "group": "one",
+  "view": "first",
+  "dset": "adni1",
+  "name": "mlp_adni1_first_k0_h128-128",
+  "config": {
+   "model": "mlp",
+   "dset": "adni1",
+   "view": "first",
+   "K": 0,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method mlp --view first --n_components 0 --hidden_mlp_sizes 128,128 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/mlp_adni1_first_k0_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "mlp",
+  "group": "one",
+  "view": "second",
+  "dset": "adni2",
+  "name": "mlp_adni2_second_k0_h32-32",
+  "config": {
+   "model": "mlp",
+   "dset": "adni2",
+   "view": "second",
+   "K": 0,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method mlp --view second --n_components 0 --hidden_mlp_sizes 32,32 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/mlp_adni2_second_k0_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "mlp",
+  "group": "one",
+  "view": "first",
+  "dset": "adni3",
+  "name": "mlp_adni3_first_k0_h32-32",
+  "config": {
+   "model": "mlp",
+   "dset": "adni3",
+   "view": "first",
+   "K": 0,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method mlp --view first --n_components 0 --hidden_mlp_sizes 32,32 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/mlp_adni3_first_k0_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "mlp",
+  "group": "one",
+  "view": "second",
+  "dset": "dsads_loc_stats",
+  "name": "mlp_dsads_loc_stats_second_k0_h128",
+  "config": {
+   "model": "mlp",
+   "dset": "dsads_loc_stats",
+   "view": "second",
+   "K": 0,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method mlp --view second --n_components 0 --hidden_mlp_sizes 128 --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/mlp_dsads_loc_stats_second_k0_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "mlp",
+  "group": "one",
+  "view": "second",
+  "dset": "mhealth_loc_stats",
+  "name": "mlp_mhealth_loc_stats_second_k0_h128-128-128",
+  "config": {
+   "model": "mlp",
+   "dset": "mhealth_loc_stats",
+   "view": "second",
+   "K": 0,
+   "hidden": "128,128,128"
+  },
+  "command": "python training/train_baselines.py --method mlp --view second --n_components 0 --hidden_mlp_sizes 128,128,128 --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/mlp_mhealth_loc_stats_second_k0_h128-128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "mlp",
+  "group": "one",
+  "view": "first",
+  "dset": "realdisp_loc_stats",
+  "name": "mlp_realdisp_loc_stats_first_k0_h128",
+  "config": {
+   "model": "mlp",
+   "dset": "realdisp_loc_stats",
+   "view": "first",
+   "K": 0,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method mlp --view first --n_components 0 --hidden_mlp_sizes 128 --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/mlp_realdisp_loc_stats_first_k0_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "pca",
+  "group": "both",
+  "view": "both",
+  "dset": "abide",
+  "name": "pca_abide_both_k10_h32-32",
+  "config": {
+   "model": "pca",
+   "dset": "abide",
+   "view": "both",
+   "K": 10,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method pca --view both --n_components 10 --hidden_mlp_sizes 32,32 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/pca_abide_both_k10_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "pca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni1",
+  "name": "pca_adni1_both_k5_h128-128",
+  "config": {
+   "model": "pca",
+   "dset": "adni1",
+   "view": "both",
+   "K": 5,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method pca --view both --n_components 5 --hidden_mlp_sizes 128,128 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/pca_adni1_both_k5_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "pca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni2",
+  "name": "pca_adni2_both_k5_h32-32",
+  "config": {
+   "model": "pca",
+   "dset": "adni2",
+   "view": "both",
+   "K": 5,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method pca --view both --n_components 5 --hidden_mlp_sizes 32,32 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/pca_adni2_both_k5_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "pca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni3",
+  "name": "pca_adni3_both_k5_h32-32",
+  "config": {
+   "model": "pca",
+   "dset": "adni3",
+   "view": "both",
+   "K": 5,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method pca --view both --n_components 5 --hidden_mlp_sizes 32,32 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/pca_adni3_both_k5_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "pca",
+  "group": "both",
+  "view": "both",
+  "dset": "dsads_loc_stats",
+  "name": "pca_dsads_loc_stats_both_k20_h128-128-128",
+  "config": {
+   "model": "pca",
+   "dset": "dsads_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "128,128,128"
+  },
+  "command": "python training/train_baselines.py --method pca --view both --n_components 20 --hidden_mlp_sizes 128,128,128 --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/pca_dsads_loc_stats_both_k20_h128-128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "pca",
+  "group": "both",
+  "view": "both",
+  "dset": "mhealth_loc_stats",
+  "name": "pca_mhealth_loc_stats_both_k20_h128-128-128",
+  "config": {
+   "model": "pca",
+   "dset": "mhealth_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "128,128,128"
+  },
+  "command": "python training/train_baselines.py --method pca --view both --n_components 20 --hidden_mlp_sizes 128,128,128 --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/pca_mhealth_loc_stats_both_k20_h128-128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "pca",
+  "group": "both",
+  "view": "both",
+  "dset": "realdisp_loc_stats",
+  "name": "pca_realdisp_loc_stats_both_k20_h128-128-128",
+  "config": {
+   "model": "pca",
+   "dset": "realdisp_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "128,128,128"
+  },
+  "command": "python training/train_baselines.py --method pca --view both --n_components 20 --hidden_mlp_sizes 128,128,128 --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/pca_realdisp_loc_stats_both_k20_h128-128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "pca",
+  "group": "one",
+  "view": "first",
+  "dset": "abide",
+  "name": "pca_abide_first_k10_h128",
+  "config": {
+   "model": "pca",
+   "dset": "abide",
+   "view": "first",
+   "K": 10,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method pca --view first --n_components 10 --hidden_mlp_sizes 128 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/pca_abide_first_k10_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "pca",
+  "group": "one",
+  "view": "first",
+  "dset": "adni1",
+  "name": "pca_adni1_first_k5_h128-128",
+  "config": {
+   "model": "pca",
+   "dset": "adni1",
+   "view": "first",
+   "K": 5,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method pca --view first --n_components 5 --hidden_mlp_sizes 128,128 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/pca_adni1_first_k5_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "pca",
+  "group": "one",
+  "view": "first",
+  "dset": "adni2",
+  "name": "pca_adni2_first_k5_h32-32",
+  "config": {
+   "model": "pca",
+   "dset": "adni2",
+   "view": "first",
+   "K": 5,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method pca --view first --n_components 5 --hidden_mlp_sizes 32,32 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/pca_adni2_first_k5_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "pca",
+  "group": "one",
+  "view": "first",
+  "dset": "adni3",
+  "name": "pca_adni3_first_k5_h128-128",
+  "config": {
+   "model": "pca",
+   "dset": "adni3",
+   "view": "first",
+   "K": 5,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method pca --view first --n_components 5 --hidden_mlp_sizes 128,128 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/pca_adni3_first_k5_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "pca",
+  "group": "one",
+  "view": "second",
+  "dset": "dsads_loc_stats",
+  "name": "pca_dsads_loc_stats_second_k20_h128-128",
+  "config": {
+   "model": "pca",
+   "dset": "dsads_loc_stats",
+   "view": "second",
+   "K": 20,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method pca --view second --n_components 20 --hidden_mlp_sizes 128,128 --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/pca_dsads_loc_stats_second_k20_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "pca",
+  "group": "one",
+  "view": "second",
+  "dset": "mhealth_loc_stats",
+  "name": "pca_mhealth_loc_stats_second_k20_h128",
+  "config": {
+   "model": "pca",
+   "dset": "mhealth_loc_stats",
+   "view": "second",
+   "K": 20,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method pca --view second --n_components 20 --hidden_mlp_sizes 128 --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/pca_mhealth_loc_stats_second_k20_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "pca",
+  "group": "one",
+  "view": "first",
+  "dset": "realdisp_loc_stats",
+  "name": "pca_realdisp_loc_stats_first_k20_h128",
+  "config": {
+   "model": "pca",
+   "dset": "realdisp_loc_stats",
+   "view": "first",
+   "K": 20,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method pca --view first --n_components 20 --hidden_mlp_sizes 128 --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/pca_realdisp_loc_stats_first_k20_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "pls",
+  "group": "both",
+  "view": "both",
+  "dset": "abide",
+  "name": "pls_abide_both_k5_h128",
+  "config": {
+   "model": "pls",
+   "dset": "abide",
+   "view": "both",
+   "K": 5,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method pls --view both --n_components 5 --hidden_mlp_sizes 128 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/pls_abide_both_k5_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "pls",
+  "group": "both",
+  "view": "both",
+  "dset": "adni1",
+  "name": "pls_adni1_both_k5_h128-128",
+  "config": {
+   "model": "pls",
+   "dset": "adni1",
+   "view": "both",
+   "K": 5,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method pls --view both --n_components 5 --hidden_mlp_sizes 128,128 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/pls_adni1_both_k5_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "pls",
+  "group": "both",
+  "view": "both",
+  "dset": "adni2",
+  "name": "pls_adni2_both_k5_h128-128",
+  "config": {
+   "model": "pls",
+   "dset": "adni2",
+   "view": "both",
+   "K": 5,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method pls --view both --n_components 5 --hidden_mlp_sizes 128,128 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/pls_adni2_both_k5_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "pls",
+  "group": "both",
+  "view": "both",
+  "dset": "adni3",
+  "name": "pls_adni3_both_k5_h32-32",
+  "config": {
+   "model": "pls",
+   "dset": "adni3",
+   "view": "both",
+   "K": 5,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method pls --view both --n_components 5 --hidden_mlp_sizes 32,32 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/pls_adni3_both_k5_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "pls",
+  "group": "both",
+  "view": "both",
+  "dset": "dsads_loc_stats",
+  "name": "pls_dsads_loc_stats_both_k20_h128-128",
+  "config": {
+   "model": "pls",
+   "dset": "dsads_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method pls --view both --n_components 20 --hidden_mlp_sizes 128,128 --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/pls_dsads_loc_stats_both_k20_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "pls",
+  "group": "both",
+  "view": "both",
+  "dset": "mhealth_loc_stats",
+  "name": "pls_mhealth_loc_stats_both_k10_h32",
+  "config": {
+   "model": "pls",
+   "dset": "mhealth_loc_stats",
+   "view": "both",
+   "K": 10,
+   "hidden": "32"
+  },
+  "command": "python training/train_baselines.py --method pls --view both --n_components 10 --hidden_mlp_sizes 32 --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/pls_mhealth_loc_stats_both_k10_h32"
+ },
+ {
+  "experiment": "main",
+  "model": "pls",
+  "group": "both",
+  "view": "both",
+  "dset": "realdisp_loc_stats",
+  "name": "pls_realdisp_loc_stats_both_k20_h128-128-128",
+  "config": {
+   "model": "pls",
+   "dset": "realdisp_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "128,128,128"
+  },
+  "command": "python training/train_baselines.py --method pls --view both --n_components 20 --hidden_mlp_sizes 128,128,128 --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/pls_realdisp_loc_stats_both_k20_h128-128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "rcca",
+  "group": "both",
+  "view": "both",
+  "dset": "abide",
+  "name": "rcca_abide_both_k20_h32-32-32",
+  "config": {
+   "model": "rcca",
+   "dset": "abide",
+   "view": "both",
+   "K": 20,
+   "hidden": "32,32,32"
+  },
+  "command": "python training/train_baselines.py --method rcca --view both --n_components 20 --hidden_mlp_sizes 32,32,32 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/rcca_abide_both_k20_h32-32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "rcca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni1",
+  "name": "rcca_adni1_both_k20_h128",
+  "config": {
+   "model": "rcca",
+   "dset": "adni1",
+   "view": "both",
+   "K": 20,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method rcca --view both --n_components 20 --hidden_mlp_sizes 128 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/rcca_adni1_both_k20_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "rcca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni2",
+  "name": "rcca_adni2_both_k20_h128",
+  "config": {
+   "model": "rcca",
+   "dset": "adni2",
+   "view": "both",
+   "K": 20,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method rcca --view both --n_components 20 --hidden_mlp_sizes 128 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/rcca_adni2_both_k20_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "rcca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni3",
+  "name": "rcca_adni3_both_k10_h32-32",
+  "config": {
+   "model": "rcca",
+   "dset": "adni3",
+   "view": "both",
+   "K": 10,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method rcca --view both --n_components 10 --hidden_mlp_sizes 32,32 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/rcca_adni3_both_k10_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "rcca",
+  "group": "both",
+  "view": "both",
+  "dset": "dsads_loc_stats",
+  "name": "rcca_dsads_loc_stats_both_k20_h32",
+  "config": {
+   "model": "rcca",
+   "dset": "dsads_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "32"
+  },
+  "command": "python training/train_baselines.py --method rcca --view both --n_components 20 --hidden_mlp_sizes 32 --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/rcca_dsads_loc_stats_both_k20_h32"
+ },
+ {
+  "experiment": "main",
+  "model": "rcca",
+  "group": "both",
+  "view": "both",
+  "dset": "mhealth_loc_stats",
+  "name": "rcca_mhealth_loc_stats_both_k20_h128-128",
+  "config": {
+   "model": "rcca",
+   "dset": "mhealth_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method rcca --view both --n_components 20 --hidden_mlp_sizes 128,128 --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/rcca_mhealth_loc_stats_both_k20_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "rcca",
+  "group": "both",
+  "view": "both",
+  "dset": "realdisp_loc_stats",
+  "name": "rcca_realdisp_loc_stats_both_k20_h128",
+  "config": {
+   "model": "rcca",
+   "dset": "realdisp_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method rcca --view both --n_components 20 --hidden_mlp_sizes 128 --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/rcca_realdisp_loc_stats_both_k20_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "sdgcca",
+  "group": "both",
+  "view": "both",
+  "dset": "abide",
+  "name": "sdgcca_abide_e2000-500-125_k10_lr0.0001_reg0.01",
+  "config": {
+   "model": "sdgcca",
+   "dset": "abide",
+   "view": "both",
+   "emb": [
+    2000,
+    500,
+    125
+   ],
+   "K": 10,
+   "lr": 0.0001,
+   "reg": 0.01
+  },
+  "command": "python training/train_sdgcca.py --n_components 10 --sdgcca_emb 2000,500,125 --lr 0.0001 --weight_decay 0.01 --nEpochs 1000 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/sdgcca_abide_e2000-500-125_k10_lr0.0001_reg0.01"
+ },
+ {
+  "experiment": "main",
+  "model": "sdgcca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni1",
+  "name": "sdgcca_adni1_e1024-256-64_k5_lr0.0001_reg0.01",
+  "config": {
+   "model": "sdgcca",
+   "dset": "adni1",
+   "view": "both",
+   "emb": [
+    1024,
+    256,
+    64
+   ],
+   "K": 5,
+   "lr": 0.0001,
+   "reg": 0.01
+  },
+  "command": "python training/train_sdgcca.py --n_components 5 --sdgcca_emb 1024,256,64 --lr 0.0001 --weight_decay 0.01 --nEpochs 1000 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/sdgcca_adni1_e1024-256-64_k5_lr0.0001_reg0.01"
+ },
+ {
+  "experiment": "main",
+  "model": "sdgcca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni2",
+  "name": "sdgcca_adni2_e1024-256-64_k20_lr0.0001_reg0.0001",
+  "config": {
+   "model": "sdgcca",
+   "dset": "adni2",
+   "view": "both",
+   "emb": [
+    1024,
+    256,
+    64
+   ],
+   "K": 20,
+   "lr": 0.0001,
+   "reg": 0.0001
+  },
+  "command": "python training/train_sdgcca.py --n_components 20 --sdgcca_emb 1024,256,64 --lr 0.0001 --weight_decay 0.0001 --nEpochs 1000 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/sdgcca_adni2_e1024-256-64_k20_lr0.0001_reg0.0001"
+ },
+ {
+  "experiment": "main",
+  "model": "sdgcca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni3",
+  "name": "sdgcca_adni3_e1024-256-64_k5_lr0.0001_reg0.01",
+  "config": {
+   "model": "sdgcca",
+   "dset": "adni3",
+   "view": "both",
+   "emb": [
+    1024,
+    256,
+    64
+   ],
+   "K": 5,
+   "lr": 0.0001,
+   "reg": 0.01
+  },
+  "command": "python training/train_sdgcca.py --n_components 5 --sdgcca_emb 1024,256,64 --lr 0.0001 --weight_decay 0.01 --nEpochs 1000 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/sdgcca_adni3_e1024-256-64_k5_lr0.0001_reg0.01"
+ },
+ {
+  "experiment": "main",
+  "model": "sdgcca",
+  "group": "both",
+  "view": "both",
+  "dset": "dsads_loc_stats",
+  "name": "sdgcca_dsads_loc_stats_e1014-253-63_k20_lr0.0001_reg0",
+  "config": {
+   "model": "sdgcca",
+   "dset": "dsads_loc_stats",
+   "view": "both",
+   "emb": [
+    1014,
+    253,
+    63
+   ],
+   "K": 20,
+   "lr": 0.0001,
+   "reg": 0.0
+  },
+  "command": "python training/train_sdgcca.py --n_components 20 --sdgcca_emb 1014,253,63 --lr 0.0001 --weight_decay 0.0 --nEpochs 1000 --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/sdgcca_dsads_loc_stats_e1014-253-63_k20_lr0.0001_reg0"
+ },
+ {
+  "experiment": "main",
+  "model": "sdgcca",
+  "group": "both",
+  "view": "both",
+  "dset": "mhealth_loc_stats",
+  "name": "sdgcca_mhealth_loc_stats_e512-128-32_k20_lr0.0001_reg0.0001",
+  "config": {
+   "model": "sdgcca",
+   "dset": "mhealth_loc_stats",
+   "view": "both",
+   "emb": [
+    512,
+    128,
+    32
+   ],
+   "K": 20,
+   "lr": 0.0001,
+   "reg": 0.0001
+  },
+  "command": "python training/train_sdgcca.py --n_components 20 --sdgcca_emb 512,128,32 --lr 0.0001 --weight_decay 0.0001 --nEpochs 1000 --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/sdgcca_mhealth_loc_stats_e512-128-32_k20_lr0.0001_reg0.0001"
+ },
+ {
+  "experiment": "main",
+  "model": "sdgcca",
+  "group": "both",
+  "view": "both",
+  "dset": "realdisp_loc_stats",
+  "name": "sdgcca_realdisp_loc_stats_e512-128-32_k20_lr0.0001_reg0.0001",
+  "config": {
+   "model": "sdgcca",
+   "dset": "realdisp_loc_stats",
+   "view": "both",
+   "emb": [
+    512,
+    128,
+    32
+   ],
+   "K": 20,
+   "lr": 0.0001,
+   "reg": 0.0001
+  },
+  "command": "python training/train_sdgcca.py --n_components 20 --sdgcca_emb 512,128,32 --lr 0.0001 --weight_decay 0.0001 --nEpochs 1000 --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/sdgcca_realdisp_loc_stats_e512-128-32_k20_lr0.0001_reg0.0001"
+ },
+ {
+  "experiment": "main",
+  "model": "spca",
+  "group": "both",
+  "view": "both",
+  "dset": "abide",
+  "name": "spca_abide_both_k10_h128",
+  "config": {
+   "model": "spca",
+   "dset": "abide",
+   "view": "both",
+   "K": 10,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method spca --view both --n_components 10 --hidden_mlp_sizes 128 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/spca_abide_both_k10_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "spca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni1",
+  "name": "spca_adni1_both_k5_h128-128",
+  "config": {
+   "model": "spca",
+   "dset": "adni1",
+   "view": "both",
+   "K": 5,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method spca --view both --n_components 5 --hidden_mlp_sizes 128,128 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/spca_adni1_both_k5_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "spca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni2",
+  "name": "spca_adni2_both_k5_h32-32",
+  "config": {
+   "model": "spca",
+   "dset": "adni2",
+   "view": "both",
+   "K": 5,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method spca --view both --n_components 5 --hidden_mlp_sizes 32,32 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/spca_adni2_both_k5_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "spca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni3",
+  "name": "spca_adni3_both_k5_h128-128",
+  "config": {
+   "model": "spca",
+   "dset": "adni3",
+   "view": "both",
+   "K": 5,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method spca --view both --n_components 5 --hidden_mlp_sizes 128,128 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/spca_adni3_both_k5_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "spca",
+  "group": "both",
+  "view": "both",
+  "dset": "dsads_loc_stats",
+  "name": "spca_dsads_loc_stats_both_k20_h32-32",
+  "config": {
+   "model": "spca",
+   "dset": "dsads_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method spca --view both --n_components 20 --hidden_mlp_sizes 32,32 --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/spca_dsads_loc_stats_both_k20_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "spca",
+  "group": "both",
+  "view": "both",
+  "dset": "mhealth_loc_stats",
+  "name": "spca_mhealth_loc_stats_both_k20_h128-128-128",
+  "config": {
+   "model": "spca",
+   "dset": "mhealth_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "128,128,128"
+  },
+  "command": "python training/train_baselines.py --method spca --view both --n_components 20 --hidden_mlp_sizes 128,128,128 --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/spca_mhealth_loc_stats_both_k20_h128-128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "spca",
+  "group": "both",
+  "view": "both",
+  "dset": "realdisp_loc_stats",
+  "name": "spca_realdisp_loc_stats_both_k20_h128",
+  "config": {
+   "model": "spca",
+   "dset": "realdisp_loc_stats",
+   "view": "both",
+   "K": 20,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method spca --view both --n_components 20 --hidden_mlp_sizes 128 --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/spca_realdisp_loc_stats_both_k20_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "spca",
+  "group": "one",
+  "view": "first",
+  "dset": "abide",
+  "name": "spca_abide_first_k10_h128",
+  "config": {
+   "model": "spca",
+   "dset": "abide",
+   "view": "first",
+   "K": 10,
+   "hidden": "128"
+  },
+  "command": "python training/train_baselines.py --method spca --view first --n_components 10 --hidden_mlp_sizes 128 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/spca_abide_first_k10_h128"
+ },
+ {
+  "experiment": "main",
+  "model": "spca",
+  "group": "one",
+  "view": "first",
+  "dset": "adni1",
+  "name": "spca_adni1_first_k5_h128-128",
+  "config": {
+   "model": "spca",
+   "dset": "adni1",
+   "view": "first",
+   "K": 5,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method spca --view first --n_components 5 --hidden_mlp_sizes 128,128 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/spca_adni1_first_k5_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "spca",
+  "group": "one",
+  "view": "first",
+  "dset": "adni2",
+  "name": "spca_adni2_first_k5_h32-32",
+  "config": {
+   "model": "spca",
+   "dset": "adni2",
+   "view": "first",
+   "K": 5,
+   "hidden": "32,32"
+  },
+  "command": "python training/train_baselines.py --method spca --view first --n_components 5 --hidden_mlp_sizes 32,32 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/spca_adni2_first_k5_h32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "spca",
+  "group": "one",
+  "view": "first",
+  "dset": "adni3",
+  "name": "spca_adni3_first_k5_h128-128",
+  "config": {
+   "model": "spca",
+   "dset": "adni3",
+   "view": "first",
+   "K": 5,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method spca --view first --n_components 5 --hidden_mlp_sizes 128,128 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/spca_adni3_first_k5_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "spca",
+  "group": "one",
+  "view": "second",
+  "dset": "dsads_loc_stats",
+  "name": "spca_dsads_loc_stats_second_k20_h32-32-32",
+  "config": {
+   "model": "spca",
+   "dset": "dsads_loc_stats",
+   "view": "second",
+   "K": 20,
+   "hidden": "32,32,32"
+  },
+  "command": "python training/train_baselines.py --method spca --view second --n_components 20 --hidden_mlp_sizes 32,32,32 --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/spca_dsads_loc_stats_second_k20_h32-32-32"
+ },
+ {
+  "experiment": "main",
+  "model": "spca",
+  "group": "one",
+  "view": "second",
+  "dset": "mhealth_loc_stats",
+  "name": "spca_mhealth_loc_stats_second_k20_h128-128",
+  "config": {
+   "model": "spca",
+   "dset": "mhealth_loc_stats",
+   "view": "second",
+   "K": 20,
+   "hidden": "128,128"
+  },
+  "command": "python training/train_baselines.py --method spca --view second --n_components 20 --hidden_mlp_sizes 128,128 --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/spca_mhealth_loc_stats_second_k20_h128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "spca",
+  "group": "one",
+  "view": "first",
+  "dset": "realdisp_loc_stats",
+  "name": "spca_realdisp_loc_stats_first_k20_h128-128-128",
+  "config": {
+   "model": "spca",
+   "dset": "realdisp_loc_stats",
+   "view": "first",
+   "K": 20,
+   "hidden": "128,128,128"
+  },
+  "command": "python training/train_baselines.py --method spca --view first --n_components 20 --hidden_mlp_sizes 128,128,128 --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/spca_realdisp_loc_stats_first_k20_h128-128-128"
+ },
+ {
+  "experiment": "main",
+  "model": "tocca",
+  "group": "both",
+  "view": "both",
+  "dset": "abide",
+  "name": "tocca_abide_w_L2_w200_s10_lam0.001_l20_lr0.01_b2000_do0.3",
+  "config": {
+   "model": "tocca",
+   "dset": "abide",
+   "view": "both",
+   "type": "w",
+   "layers": 2,
+   "width": 200,
+   "shared": 10,
+   "l2dist": 0.001,
+   "l2": 0.0,
+   "lr": 0.01,
+   "batch": 2000,
+   "dropout": 0.3
+  },
+  "command": "python training/train_tocca.py --tocca_type w --tocca_layers 2 --tocca_width 200 --tocca_shared 10 --tocca_l2dist 0.001 --weight_decay 0.0 --lr 0.01 --batchSize 2000 --dropout 0.3 --tocca_momentum 0.99 --tocca_zca 1e-4 --nEpochs 1000 --patience 100 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/tocca_abide_w_L2_w200_s10_lam0.001_l20_lr0.01_b2000_do0.3"
+ },
+ {
+  "experiment": "main",
+  "model": "tocca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni1",
+  "name": "tocca_adni1_w_L2_w200_s20_lam0.1_l20_lr0.01_b2000_do0.5",
+  "config": {
+   "model": "tocca",
+   "dset": "adni1",
+   "view": "both",
+   "type": "w",
+   "layers": 2,
+   "width": 200,
+   "shared": 20,
+   "l2dist": 0.1,
+   "l2": 0.0,
+   "lr": 0.01,
+   "batch": 2000,
+   "dropout": 0.5
+  },
+  "command": "python training/train_tocca.py --tocca_type w --tocca_layers 2 --tocca_width 200 --tocca_shared 20 --tocca_l2dist 0.1 --weight_decay 0.0 --lr 0.01 --batchSize 2000 --dropout 0.5 --tocca_momentum 0.99 --tocca_zca 1e-4 --nEpochs 1000 --patience 100 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/tocca_adni1_w_L2_w200_s20_lam0.1_l20_lr0.01_b2000_do0.5"
+ },
+ {
+  "experiment": "main",
+  "model": "tocca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni2",
+  "name": "tocca_adni2_w_L3_w200_s10_lam0.1_l20.0001_lr0.01_b2000_do0.5",
+  "config": {
+   "model": "tocca",
+   "dset": "adni2",
+   "view": "both",
+   "type": "w",
+   "layers": 3,
+   "width": 200,
+   "shared": 10,
+   "l2dist": 0.1,
+   "l2": 0.0001,
+   "lr": 0.01,
+   "batch": 2000,
+   "dropout": 0.5
+  },
+  "command": "python training/train_tocca.py --tocca_type w --tocca_layers 3 --tocca_width 200 --tocca_shared 10 --tocca_l2dist 0.1 --weight_decay 0.0001 --lr 0.01 --batchSize 2000 --dropout 0.5 --tocca_momentum 0.99 --tocca_zca 1e-4 --nEpochs 1000 --patience 100 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/tocca_adni2_w_L3_w200_s10_lam0.1_l20.0001_lr0.01_b2000_do0.5"
+ },
+ {
+  "experiment": "main",
+  "model": "tocca",
+  "group": "both",
+  "view": "both",
+  "dset": "adni3",
+  "name": "tocca_adni3_w_L2_w200_s20_lam1e-05_l20_lr0.01_b2000_do0.3",
+  "config": {
+   "model": "tocca",
+   "dset": "adni3",
+   "view": "both",
+   "type": "w",
+   "layers": 2,
+   "width": 200,
+   "shared": 20,
+   "l2dist": 1e-05,
+   "l2": 0.0,
+   "lr": 0.01,
+   "batch": 2000,
+   "dropout": 0.3
+  },
+  "command": "python training/train_tocca.py --tocca_type w --tocca_layers 2 --tocca_width 200 --tocca_shared 20 --tocca_l2dist 1e-05 --weight_decay 0.0 --lr 0.01 --batchSize 2000 --dropout 0.3 --tocca_momentum 0.99 --tocca_zca 1e-4 --nEpochs 1000 --patience 100 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/tocca_adni3_w_L2_w200_s20_lam1e-05_l20_lr0.01_b2000_do0.3"
+ },
+ {
+  "experiment": "main",
+  "model": "tocca",
+  "group": "both",
+  "view": "both",
+  "dset": "dsads_loc_stats",
+  "name": "tocca_dsads_loc_stats_w_L3_w391_s10_lam0.1_l20_lr0.01_b1000_do0.5",
+  "config": {
+   "model": "tocca",
+   "dset": "dsads_loc_stats",
+   "view": "both",
+   "type": "w",
+   "layers": 3,
+   "width": 391,
+   "shared": 10,
+   "l2dist": 0.1,
+   "l2": 0.0,
+   "lr": 0.01,
+   "batch": 1000,
+   "dropout": 0.5
+  },
+  "command": "python training/train_tocca.py --tocca_type w --tocca_layers 3 --tocca_width 391 --tocca_shared 10 --tocca_l2dist 0.1 --weight_decay 0.0 --lr 0.01 --batchSize 1000 --dropout 0.5 --tocca_momentum 0.99 --tocca_zca 1e-4 --nEpochs 1000 --patience 100 --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/tocca_dsads_loc_stats_w_L3_w391_s10_lam0.1_l20_lr0.01_b1000_do0.5"
+ },
+ {
+  "experiment": "main",
+  "model": "tocca",
+  "group": "both",
+  "view": "both",
+  "dset": "mhealth_loc_stats",
+  "name": "tocca_mhealth_loc_stats_w_L1_w200_s10_lam1e-05_l20.0001_lr0.01_b1000_do0.5",
+  "config": {
+   "model": "tocca",
+   "dset": "mhealth_loc_stats",
+   "view": "both",
+   "type": "w",
+   "layers": 1,
+   "width": 200,
+   "shared": 10,
+   "l2dist": 1e-05,
+   "l2": 0.0001,
+   "lr": 0.01,
+   "batch": 1000,
+   "dropout": 0.5
+  },
+  "command": "python training/train_tocca.py --tocca_type w --tocca_layers 1 --tocca_width 200 --tocca_shared 10 --tocca_l2dist 1e-05 --weight_decay 0.0001 --lr 0.01 --batchSize 1000 --dropout 0.5 --tocca_momentum 0.99 --tocca_zca 1e-4 --nEpochs 1000 --patience 100 --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/tocca_mhealth_loc_stats_w_L1_w200_s10_lam1e-05_l20.0001_lr0.01_b1000_do0.5"
+ },
+ {
+  "experiment": "main",
+  "model": "tocca",
+  "group": "both",
+  "view": "both",
+  "dset": "realdisp_loc_stats",
+  "name": "tocca_realdisp_loc_stats_w_L3_w200_s10_lam0.001_l20.0001_lr0.01_b1000_do0.5",
+  "config": {
+   "model": "tocca",
+   "dset": "realdisp_loc_stats",
+   "view": "both",
+   "type": "w",
+   "layers": 3,
+   "width": 200,
+   "shared": 10,
+   "l2dist": 0.001,
+   "l2": 0.0001,
+   "lr": 0.01,
+   "batch": 1000,
+   "dropout": 0.5
+  },
+  "command": "python training/train_tocca.py --tocca_type w --tocca_layers 3 --tocca_width 200 --tocca_shared 10 --tocca_l2dist 0.001 --weight_decay 0.0001 --lr 0.01 --batchSize 1000 --dropout 0.5 --tocca_momentum 0.99 --tocca_zca 1e-4 --nEpochs 1000 --patience 100 --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/tocca_realdisp_loc_stats_w_L3_w200_s10_lam0.001_l20.0001_lr0.01_b1000_do0.5"
+ },
+ {
+  "experiment": "main",
+  "model": "vnn",
+  "group": "both",
+  "view": "both",
+  "dset": "abide",
+  "name": "vnn_abide_both_F16_L3_K3_cat_do0.5_wd1e-05_ln0",
+  "config": {
+   "model": "vnn",
+   "dset": "abide",
+   "view": "both",
+   "F": 16,
+   "L": 3,
+   "K": 3,
+   "dropout": 0.5,
+   "wd": 1e-05,
+   "ln": false
+  },
+  "command": "python training/train_vnn.py --view both --hidden_sizes 16,16,16 --hidden_mlp_sizes 16,128 --K 3 --dropout 0.5 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/vnn_abide_both_F16_L3_K3_cat_do0.5_wd1e-05_ln0"
+ },
+ {
+  "experiment": "main",
+  "model": "vnn",
+  "group": "both",
+  "view": "both",
+  "dset": "adni1",
+  "name": "vnn_adni1_both_F64_L2_K1_cat_do0.5_wd1e-05_ln1",
+  "config": {
+   "model": "vnn",
+   "dset": "adni1",
+   "view": "both",
+   "F": 64,
+   "L": 2,
+   "K": 1,
+   "dropout": 0.5,
+   "wd": 1e-05,
+   "ln": true
+  },
+  "command": "python training/train_vnn.py --view both --hidden_sizes 64,64 --hidden_mlp_sizes 64,128 --K 1 --dropout 0.5 --weight_decay 1e-05 --use_layer_norm True --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/vnn_adni1_both_F64_L2_K1_cat_do0.5_wd1e-05_ln1"
+ },
+ {
+  "experiment": "main",
+  "model": "vnn",
+  "group": "both",
+  "view": "both",
+  "dset": "adni2",
+  "name": "vnn_adni2_both_F16_L1_K2_cat_do0.5_wd1e-05_ln0",
+  "config": {
+   "model": "vnn",
+   "dset": "adni2",
+   "view": "both",
+   "F": 16,
+   "L": 1,
+   "K": 2,
+   "dropout": 0.5,
+   "wd": 1e-05,
+   "ln": false
+  },
+  "command": "python training/train_vnn.py --view both --hidden_sizes 16 --hidden_mlp_sizes 16,128 --K 2 --dropout 0.5 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/vnn_adni2_both_F16_L1_K2_cat_do0.5_wd1e-05_ln0"
+ },
+ {
+  "experiment": "main",
+  "model": "vnn",
+  "group": "both",
+  "view": "both",
+  "dset": "adni3",
+  "name": "vnn_adni3_both_F128_L3_K3_cat_do0.3_wd1e-05_ln0",
+  "config": {
+   "model": "vnn",
+   "dset": "adni3",
+   "view": "both",
+   "F": 128,
+   "L": 3,
+   "K": 3,
+   "dropout": 0.3,
+   "wd": 1e-05,
+   "ln": false
+  },
+  "command": "python training/train_vnn.py --view both --hidden_sizes 128,128,128 --hidden_mlp_sizes 128,128 --K 3 --dropout 0.3 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/vnn_adni3_both_F128_L3_K3_cat_do0.3_wd1e-05_ln0"
+ },
+ {
+  "experiment": "main",
+  "model": "vnn",
+  "group": "both",
+  "view": "both",
+  "dset": "dsads_loc_stats",
+  "name": "vnn_dsads_loc_stats_both_F128_L3_K2_cat_do0.5_wd0.001_ln0",
+  "config": {
+   "model": "vnn",
+   "dset": "dsads_loc_stats",
+   "view": "both",
+   "F": 128,
+   "L": 3,
+   "K": 2,
+   "dropout": 0.5,
+   "wd": 0.001,
+   "ln": false
+  },
+  "command": "python training/train_vnn.py --view both --hidden_sizes 128,128,128 --hidden_mlp_sizes 128,128 --K 2 --dropout 0.5 --weight_decay 0.001 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 1000 --lr 0.01 --nEpochs 1000 --patience 100 --cov_source raw --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/vnn_dsads_loc_stats_both_F128_L3_K2_cat_do0.5_wd0.001_ln0"
+ },
+ {
+  "experiment": "main",
+  "model": "vnn",
+  "group": "both",
+  "view": "both",
+  "dset": "mhealth_loc_stats",
+  "name": "vnn_mhealth_loc_stats_both_F32_L1_K3_cat_do0.5_wd1e-05_ln1",
+  "config": {
+   "model": "vnn",
+   "dset": "mhealth_loc_stats",
+   "view": "both",
+   "F": 32,
+   "L": 1,
+   "K": 3,
+   "dropout": 0.5,
+   "wd": 1e-05,
+   "ln": true
+  },
+  "command": "python training/train_vnn.py --view both --hidden_sizes 32 --hidden_mlp_sizes 32,128 --K 3 --dropout 0.5 --weight_decay 1e-05 --use_layer_norm True --ln_type graph --node_readout cat --cov_norm trace --batchSize 1000 --lr 0.01 --nEpochs 1000 --patience 100 --cov_source raw --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/vnn_mhealth_loc_stats_both_F32_L1_K3_cat_do0.5_wd1e-05_ln1"
+ },
+ {
+  "experiment": "main",
+  "model": "vnn",
+  "group": "both",
+  "view": "both",
+  "dset": "realdisp_loc_stats",
+  "name": "vnn_realdisp_loc_stats_both_F64_L3_K2_cat_do0.5_wd0.001_ln1",
+  "config": {
+   "model": "vnn",
+   "dset": "realdisp_loc_stats",
+   "view": "both",
+   "F": 64,
+   "L": 3,
+   "K": 2,
+   "dropout": 0.5,
+   "wd": 0.001,
+   "ln": true
+  },
+  "command": "python training/train_vnn.py --view both --hidden_sizes 64,64,64 --hidden_mlp_sizes 64,128 --K 2 --dropout 0.5 --weight_decay 0.001 --use_layer_norm True --ln_type graph --node_readout cat --cov_norm trace --batchSize 1000 --lr 0.01 --nEpochs 1000 --patience 100 --cov_source raw --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/vnn_realdisp_loc_stats_both_F64_L3_K2_cat_do0.5_wd0.001_ln1"
+ },
+ {
+  "experiment": "main",
+  "model": "vnn",
+  "group": "one",
+  "view": "first",
+  "dset": "abide",
+  "name": "vnn_abide_first_F4_L3_K1_cat_do0.3_wd1e-05_ln1",
+  "config": {
+   "model": "vnn",
+   "dset": "abide",
+   "view": "first",
+   "F": 4,
+   "L": 3,
+   "K": 1,
+   "dropout": 0.3,
+   "wd": 1e-05,
+   "ln": true
+  },
+  "command": "python training/train_vnn.py --view first --hidden_sizes 4,4,4 --hidden_mlp_sizes 4,128 --K 1 --dropout 0.3 --weight_decay 1e-05 --use_layer_norm True --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --dset abide --cv_folds 4 --iterations 4 --out_name runs/main/vnn_abide_first_F4_L3_K1_cat_do0.3_wd1e-05_ln1"
+ },
+ {
+  "experiment": "main",
+  "model": "vnn",
+  "group": "one",
+  "view": "first",
+  "dset": "adni1",
+  "name": "vnn_adni1_first_F64_L2_K3_cat_do0.5_wd1e-05_ln1",
+  "config": {
+   "model": "vnn",
+   "dset": "adni1",
+   "view": "first",
+   "F": 64,
+   "L": 2,
+   "K": 3,
+   "dropout": 0.5,
+   "wd": 1e-05,
+   "ln": true
+  },
+  "command": "python training/train_vnn.py --view first --hidden_sizes 64,64 --hidden_mlp_sizes 64,128 --K 3 --dropout 0.5 --weight_decay 1e-05 --use_layer_norm True --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/main/vnn_adni1_first_F64_L2_K3_cat_do0.5_wd1e-05_ln1"
+ },
+ {
+  "experiment": "main",
+  "model": "vnn",
+  "group": "one",
+  "view": "first",
+  "dset": "adni2",
+  "name": "vnn_adni2_first_F16_L3_K3_cat_do0.3_wd1e-05_ln1",
+  "config": {
+   "model": "vnn",
+   "dset": "adni2",
+   "view": "first",
+   "F": 16,
+   "L": 3,
+   "K": 3,
+   "dropout": 0.3,
+   "wd": 1e-05,
+   "ln": true
+  },
+  "command": "python training/train_vnn.py --view first --hidden_sizes 16,16,16 --hidden_mlp_sizes 16,128 --K 3 --dropout 0.3 --weight_decay 1e-05 --use_layer_norm True --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/main/vnn_adni2_first_F16_L3_K3_cat_do0.3_wd1e-05_ln1"
+ },
+ {
+  "experiment": "main",
+  "model": "vnn",
+  "group": "one",
+  "view": "first",
+  "dset": "adni3",
+  "name": "vnn_adni3_first_F128_L3_K3_cat_do0.3_wd1e-05_ln1",
+  "config": {
+   "model": "vnn",
+   "dset": "adni3",
+   "view": "first",
+   "F": 128,
+   "L": 3,
+   "K": 3,
+   "dropout": 0.3,
+   "wd": 1e-05,
+   "ln": true
+  },
+  "command": "python training/train_vnn.py --view first --hidden_sizes 128,128,128 --hidden_mlp_sizes 128,128 --K 3 --dropout 0.3 --weight_decay 1e-05 --use_layer_norm True --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/main/vnn_adni3_first_F128_L3_K3_cat_do0.3_wd1e-05_ln1"
+ },
+ {
+  "experiment": "main",
+  "model": "vnn",
+  "group": "one",
+  "view": "second",
+  "dset": "dsads_loc_stats",
+  "name": "vnn_dsads_loc_stats_second_F64_L3_K1_cat_do0.5_wd0.001_ln1",
+  "config": {
+   "model": "vnn",
+   "dset": "dsads_loc_stats",
+   "view": "second",
+   "F": 64,
+   "L": 3,
+   "K": 1,
+   "dropout": 0.5,
+   "wd": 0.001,
+   "ln": true
+  },
+  "command": "python training/train_vnn.py --view second --hidden_sizes 64,64,64 --hidden_mlp_sizes 64,128 --K 1 --dropout 0.5 --weight_decay 0.001 --use_layer_norm True --ln_type graph --node_readout cat --cov_norm trace --batchSize 1000 --lr 0.01 --nEpochs 1000 --patience 100 --cov_source raw --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/vnn_dsads_loc_stats_second_F64_L3_K1_cat_do0.5_wd0.001_ln1"
+ },
+ {
+  "experiment": "main",
+  "model": "vnn",
+  "group": "one",
+  "view": "second",
+  "dset": "mhealth_loc_stats",
+  "name": "vnn_mhealth_loc_stats_second_F128_L1_K2_cat_do0.5_wd0.0001_ln1",
+  "config": {
+   "model": "vnn",
+   "dset": "mhealth_loc_stats",
+   "view": "second",
+   "F": 128,
+   "L": 1,
+   "K": 2,
+   "dropout": 0.5,
+   "wd": 0.0001,
+   "ln": true
+  },
+  "command": "python training/train_vnn.py --view second --hidden_sizes 128 --hidden_mlp_sizes 128,128 --K 2 --dropout 0.5 --weight_decay 0.0001 --use_layer_norm True --ln_type graph --node_readout cat --cov_norm trace --batchSize 1000 --lr 0.01 --nEpochs 1000 --patience 100 --cov_source raw --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/vnn_mhealth_loc_stats_second_F128_L1_K2_cat_do0.5_wd0.0001_ln1"
+ },
+ {
+  "experiment": "main",
+  "model": "vnn",
+  "group": "one",
+  "view": "second",
+  "dset": "realdisp_loc_stats",
+  "name": "vnn_realdisp_loc_stats_second_F128_L3_K2_cat_do0.5_wd0.0001_ln0",
+  "config": {
+   "model": "vnn",
+   "dset": "realdisp_loc_stats",
+   "view": "second",
+   "F": 128,
+   "L": 3,
+   "K": 2,
+   "dropout": 0.5,
+   "wd": 0.0001,
+   "ln": false
+  },
+  "command": "python training/train_vnn.py --view second --hidden_sizes 128,128,128 --hidden_mlp_sizes 128,128 --K 2 --dropout 0.5 --weight_decay 0.0001 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 1000 --lr 0.01 --nEpochs 1000 --patience 100 --cov_source raw --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/main/vnn_realdisp_loc_stats_second_F128_L3_K2_cat_do0.5_wd0.0001_ln0"
+ },
+ {
+  "experiment": "ablation",
+  "model": "cane_cross_view",
+  "group": "both",
+  "view": "both",
+  "dset": "abide",
+  "name": "cane_abide_F4_Lv0_Lc2_K3_cat_do0.3_wd1e-05_ln1_ablcross",
+  "config": {
+   "model": "cane",
+   "dset": "abide",
+   "view": "both",
+   "F": 4,
+   "Lv": 0,
+   "Lc": 2,
+   "K": 3,
+   "dropout": 0.3,
+   "wd": 1e-05,
+   "ln": true,
+   "ablation": "cross_view"
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 4 --hidden_sizes 4,4,4 --hidden_mlp_sizes 4,128 --K 3 --dropout 0.3 --weight_decay 1e-05 --use_layer_norm True --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --ablation_type cross_view --dset abide --cv_folds 4 --iterations 4 --out_name runs/ablation/cane_abide_F4_Lv0_Lc2_K3_cat_do0.3_wd1e-05_ln1_ablcross"
+ },
+ {
+  "experiment": "ablation",
+  "model": "cane_cross_view",
+  "group": "both",
+  "view": "both",
+  "dset": "adni1",
+  "name": "cane_adni1_F64_Lv0_Lc3_K2_cat_do0.3_wd1e-05_ln0_ablcross",
+  "config": {
+   "model": "cane",
+   "dset": "adni1",
+   "view": "both",
+   "F": 64,
+   "Lv": 0,
+   "Lc": 3,
+   "K": 2,
+   "dropout": 0.3,
+   "wd": 1e-05,
+   "ln": false,
+   "ablation": "cross_view"
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 64 --hidden_sizes 64,64,64,64 --hidden_mlp_sizes 64,128 --K 2 --dropout 0.3 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --ablation_type cross_view --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/ablation/cane_adni1_F64_Lv0_Lc3_K2_cat_do0.3_wd1e-05_ln0_ablcross"
+ },
+ {
+  "experiment": "ablation",
+  "model": "cane_cross_view",
+  "group": "both",
+  "view": "both",
+  "dset": "adni2",
+  "name": "cane_adni2_F32_Lv0_Lc2_K3_cat_do0.3_wd1e-05_ln0_ablcross",
+  "config": {
+   "model": "cane",
+   "dset": "adni2",
+   "view": "both",
+   "F": 32,
+   "Lv": 0,
+   "Lc": 2,
+   "K": 3,
+   "dropout": 0.3,
+   "wd": 1e-05,
+   "ln": false,
+   "ablation": "cross_view"
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 32 --hidden_sizes 32,32,32 --hidden_mlp_sizes 32,128 --K 3 --dropout 0.3 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --ablation_type cross_view --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/ablation/cane_adni2_F32_Lv0_Lc2_K3_cat_do0.3_wd1e-05_ln0_ablcross"
+ },
+ {
+  "experiment": "ablation",
+  "model": "cane_cross_view",
+  "group": "both",
+  "view": "both",
+  "dset": "adni3",
+  "name": "cane_adni3_F16_Lv0_Lc3_K1_cat_do0.3_wd1e-05_ln0_ablcross",
+  "config": {
+   "model": "cane",
+   "dset": "adni3",
+   "view": "both",
+   "F": 16,
+   "Lv": 0,
+   "Lc": 3,
+   "K": 1,
+   "dropout": 0.3,
+   "wd": 1e-05,
+   "ln": false,
+   "ablation": "cross_view"
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 16 --hidden_sizes 16,16,16,16 --hidden_mlp_sizes 16,128 --K 1 --dropout 0.3 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --ablation_type cross_view --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/ablation/cane_adni3_F16_Lv0_Lc3_K1_cat_do0.3_wd1e-05_ln0_ablcross"
+ },
+ {
+  "experiment": "ablation",
+  "model": "cane_cross_view",
+  "group": "both",
+  "view": "both",
+  "dset": "dsads_loc_stats",
+  "name": "cane_dsads_loc_stats_F32_Lv0_Lc2_K1_cat_do0.5_wd0.0001_ln1_ablcross",
+  "config": {
+   "model": "cane",
+   "dset": "dsads_loc_stats",
+   "view": "both",
+   "F": 32,
+   "Lv": 0,
+   "Lc": 2,
+   "K": 1,
+   "dropout": 0.5,
+   "wd": 0.0001,
+   "ln": true,
+   "ablation": "cross_view"
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 32 --hidden_sizes 32,32,32 --hidden_mlp_sizes 32,128 --K 1 --dropout 0.5 --weight_decay 0.0001 --use_layer_norm True --ln_type graph --node_readout cat --cov_norm trace --batchSize 1000 --lr 0.01 --nEpochs 1000 --patience 100 --cov_source raw --ablation_type cross_view --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/ablation/cane_dsads_loc_stats_F32_Lv0_Lc2_K1_cat_do0.5_wd0.0001_ln1_ablcross"
+ },
+ {
+  "experiment": "ablation",
+  "model": "cane_cross_view",
+  "group": "both",
+  "view": "both",
+  "dset": "mhealth_loc_stats",
+  "name": "cane_mhealth_loc_stats_F64_Lv0_Lc1_K1_cat_do0.5_wd1e-05_ln0_ablcross",
+  "config": {
+   "model": "cane",
+   "dset": "mhealth_loc_stats",
+   "view": "both",
+   "F": 64,
+   "Lv": 0,
+   "Lc": 1,
+   "K": 1,
+   "dropout": 0.5,
+   "wd": 1e-05,
+   "ln": false,
+   "ablation": "cross_view"
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 64 --hidden_sizes 64,64 --hidden_mlp_sizes 64,128 --K 1 --dropout 0.5 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 1000 --lr 0.01 --nEpochs 1000 --patience 100 --cov_source raw --ablation_type cross_view --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/ablation/cane_mhealth_loc_stats_F64_Lv0_Lc1_K1_cat_do0.5_wd1e-05_ln0_ablcross"
+ },
+ {
+  "experiment": "ablation",
+  "model": "cane_cross_view",
+  "group": "both",
+  "view": "both",
+  "dset": "realdisp_loc_stats",
+  "name": "cane_realdisp_loc_stats_F32_Lv0_Lc2_K1_cat_do0.5_wd1e-05_ln0_ablcross",
+  "config": {
+   "model": "cane",
+   "dset": "realdisp_loc_stats",
+   "view": "both",
+   "F": 32,
+   "Lv": 0,
+   "Lc": 2,
+   "K": 1,
+   "dropout": 0.5,
+   "wd": 1e-05,
+   "ln": false,
+   "ablation": "cross_view"
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 32 --hidden_sizes 32,32,32 --hidden_mlp_sizes 32,128 --K 1 --dropout 0.5 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 1000 --lr 0.01 --nEpochs 1000 --patience 100 --cov_source raw --ablation_type cross_view --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/ablation/cane_realdisp_loc_stats_F32_Lv0_Lc2_K1_cat_do0.5_wd1e-05_ln0_ablcross"
+ },
+ {
+  "experiment": "ablation",
+  "model": "cane_in_view",
+  "group": "both",
+  "view": "both",
+  "dset": "abide",
+  "name": "cane_abide_F64_Lv2_Lc0_K2_cat_do0.3_wd1e-05_ln0_ablin",
+  "config": {
+   "model": "cane",
+   "dset": "abide",
+   "view": "both",
+   "F": 64,
+   "Lv": 2,
+   "Lc": 0,
+   "K": 2,
+   "dropout": 0.3,
+   "wd": 1e-05,
+   "ln": false,
+   "ablation": "in_view"
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 64,64 --hidden_sizes 64 --hidden_mlp_sizes 64,128 --K 2 --dropout 0.3 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --ablation_type in_view --dset abide --cv_folds 4 --iterations 4 --out_name runs/ablation/cane_abide_F64_Lv2_Lc0_K2_cat_do0.3_wd1e-05_ln0_ablin"
+ },
+ {
+  "experiment": "ablation",
+  "model": "cane_in_view",
+  "group": "both",
+  "view": "both",
+  "dset": "adni1",
+  "name": "cane_adni1_F64_Lv2_Lc0_K1_cat_do0.5_wd1e-05_ln0_ablin",
+  "config": {
+   "model": "cane",
+   "dset": "adni1",
+   "view": "both",
+   "F": 64,
+   "Lv": 2,
+   "Lc": 0,
+   "K": 1,
+   "dropout": 0.5,
+   "wd": 1e-05,
+   "ln": false,
+   "ablation": "in_view"
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 64,64 --hidden_sizes 64 --hidden_mlp_sizes 64,128 --K 1 --dropout 0.5 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --ablation_type in_view --dset adni1 --cv_folds 4 --iterations 4 --out_name runs/ablation/cane_adni1_F64_Lv2_Lc0_K1_cat_do0.5_wd1e-05_ln0_ablin"
+ },
+ {
+  "experiment": "ablation",
+  "model": "cane_in_view",
+  "group": "both",
+  "view": "both",
+  "dset": "adni2",
+  "name": "cane_adni2_F64_Lv1_Lc0_K2_cat_do0.3_wd1e-05_ln0_ablin",
+  "config": {
+   "model": "cane",
+   "dset": "adni2",
+   "view": "both",
+   "F": 64,
+   "Lv": 1,
+   "Lc": 0,
+   "K": 2,
+   "dropout": 0.3,
+   "wd": 1e-05,
+   "ln": false,
+   "ablation": "in_view"
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 64 --hidden_sizes 64 --hidden_mlp_sizes 64,128 --K 2 --dropout 0.3 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --ablation_type in_view --dset adni2 --cv_folds 4 --iterations 4 --out_name runs/ablation/cane_adni2_F64_Lv1_Lc0_K2_cat_do0.3_wd1e-05_ln0_ablin"
+ },
+ {
+  "experiment": "ablation",
+  "model": "cane_in_view",
+  "group": "both",
+  "view": "both",
+  "dset": "adni3",
+  "name": "cane_adni3_F64_Lv1_Lc0_K2_cat_do0.3_wd1e-05_ln0_ablin",
+  "config": {
+   "model": "cane",
+   "dset": "adni3",
+   "view": "both",
+   "F": 64,
+   "Lv": 1,
+   "Lc": 0,
+   "K": 2,
+   "dropout": 0.3,
+   "wd": 1e-05,
+   "ln": false,
+   "ablation": "in_view"
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 64 --hidden_sizes 64 --hidden_mlp_sizes 64,128 --K 2 --dropout 0.3 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 2000 --lr 0.01 --nEpochs 1000 --patience 100 --ablation_type in_view --dset adni3 --cv_folds 4 --iterations 4 --out_name runs/ablation/cane_adni3_F64_Lv1_Lc0_K2_cat_do0.3_wd1e-05_ln0_ablin"
+ },
+ {
+  "experiment": "ablation",
+  "model": "cane_in_view",
+  "group": "both",
+  "view": "both",
+  "dset": "dsads_loc_stats",
+  "name": "cane_dsads_loc_stats_F64_Lv1_Lc0_K1_cat_do0.5_wd1e-05_ln0_ablin",
+  "config": {
+   "model": "cane",
+   "dset": "dsads_loc_stats",
+   "view": "both",
+   "F": 64,
+   "Lv": 1,
+   "Lc": 0,
+   "K": 1,
+   "dropout": 0.5,
+   "wd": 1e-05,
+   "ln": false,
+   "ablation": "in_view"
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 64 --hidden_sizes 64 --hidden_mlp_sizes 64,128 --K 1 --dropout 0.5 --weight_decay 1e-05 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 1000 --lr 0.01 --nEpochs 1000 --patience 100 --cov_source raw --ablation_type in_view --dset dsads_loc_stats --cv_folds 4 --iterations 4 --out_name runs/ablation/cane_dsads_loc_stats_F64_Lv1_Lc0_K1_cat_do0.5_wd1e-05_ln0_ablin"
+ },
+ {
+  "experiment": "ablation",
+  "model": "cane_in_view",
+  "group": "both",
+  "view": "both",
+  "dset": "mhealth_loc_stats",
+  "name": "cane_mhealth_loc_stats_F32_Lv1_Lc0_K2_cat_do0.5_wd0.001_ln0_ablin",
+  "config": {
+   "model": "cane",
+   "dset": "mhealth_loc_stats",
+   "view": "both",
+   "F": 32,
+   "Lv": 1,
+   "Lc": 0,
+   "K": 2,
+   "dropout": 0.5,
+   "wd": 0.001,
+   "ln": false,
+   "ablation": "in_view"
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 32 --hidden_sizes 32 --hidden_mlp_sizes 32,128 --K 2 --dropout 0.5 --weight_decay 0.001 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 1000 --lr 0.01 --nEpochs 1000 --patience 100 --cov_source raw --ablation_type in_view --dset mhealth_loc_stats --cv_folds 4 --iterations 4 --out_name runs/ablation/cane_mhealth_loc_stats_F32_Lv1_Lc0_K2_cat_do0.5_wd0.001_ln0_ablin"
+ },
+ {
+  "experiment": "ablation",
+  "model": "cane_in_view",
+  "group": "both",
+  "view": "both",
+  "dset": "realdisp_loc_stats",
+  "name": "cane_realdisp_loc_stats_F64_Lv1_Lc0_K3_cat_do0.5_wd0.001_ln0_ablin",
+  "config": {
+   "model": "cane",
+   "dset": "realdisp_loc_stats",
+   "view": "both",
+   "F": 64,
+   "Lv": 1,
+   "Lc": 0,
+   "K": 3,
+   "dropout": 0.5,
+   "wd": 0.001,
+   "ln": false,
+   "ablation": "in_view"
+  },
+  "command": "python training/train_cane.py --hidden_vnn_sizes 64 --hidden_sizes 64 --hidden_mlp_sizes 64,128 --K 3 --dropout 0.5 --weight_decay 0.001 --use_layer_norm False --ln_type graph --node_readout cat --cov_norm trace --batchSize 1000 --lr 0.01 --nEpochs 1000 --patience 100 --cov_source raw --ablation_type in_view --dset realdisp_loc_stats --cv_folds 4 --iterations 4 --out_name runs/ablation/cane_realdisp_loc_stats_F64_Lv1_Lc0_K3_cat_do0.5_wd0.001_ln0_ablin"
+ }
+]

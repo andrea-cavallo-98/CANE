@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+runs/
+data_folder/datasets/*
+!data_folder/datasets/.gitkeep
+
+# SDGCCA baseline: adapted from https://github.com/DMCB-GIST/SDGCCA, which has no license, so it is not distributed
+models/sdgcca.py
+training/train_sdgcca.py
